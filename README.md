@@ -27,7 +27,7 @@
    - Covers problem, Midnight dual-ledger architecture, all 8 compiled circuits, security invariants, an honest Real-vs-Simulated matrix, verified benchmarks, business viability, and post-Wave roadmap.
 4. **Expanded 47-Test Automated Suite (`pkgs/contract/src/test/`):**
    - `37` real `@midnight-ntwrk/compact-runtime` lifecycle, policy-lock, multi-slot, and adversarial security tests (`veil-tender.test.ts`).
-   - `10` Compact 0.36.1 artifact manifest integrity & offline receipt tamper-resistance tests (`artifacts-and-receipt.test.ts`).
+   - `10` Compact 0.36.1 artifact manifest integrity & offline receipt tamper-resistance tests (`artifacts-and-receipt.test.mjs`).
 
 ---
 
@@ -92,7 +92,7 @@ veil-tender/
 │   │       └── test/
 │   │           ├── veil-tender-simulator.ts     # Multi-party Midnight dual-ledger runtime simulator
 │   │           ├── veil-tender.test.ts          # 37 real Compact-runtime lifecycle, policy-lock & adversarial tests
-│   │           └── artifacts-and-receipt.test.ts # 10 Compact artifact integrity & offline receipt tamper tests
+│   │           └── artifacts-and-receipt.test.mjs # 10 Compact artifact integrity & offline receipt tamper tests
 │   └── cli/
 │       ├── generate-artifact-manifest.mjs       # Build-time Compact 0.36.1 metadata & ZKIR extractor -> docs/compact-artifacts.json
 │       ├── demo.mjs                             # End-to-end 6-phase Policy-Locked CLI simulation
@@ -103,7 +103,7 @@ veil-tender/
     ├── judge-brief.html                         # 1-Page Printable Judge Brief (AKINDO Midnight Wave 3 rubric + demo video)
     ├── compact-artifacts.json                   # Build-time verified Compact 0.36.1 circuit/witness/ledger manifest
     ├── deck.html                                # 10-Slide Interactive Judge Pitch Deck
-    └── demo.mp4                                 # 57s Narrated HD Walkthrough Video
+    └── demo.mp4                                 # 1m49s Narrated HD Walkthrough Video (v1.4.0)
 ```
 
 ---

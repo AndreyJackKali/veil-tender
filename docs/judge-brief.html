@@ -324,7 +324,7 @@
         <div class="actions">
           <a class="btn btn-primary" href="./">⚡ Open Live dApp</a>
           <a class="btn" href="./#tour">▶ 60s Judge Tour</a>
-          <a class="btn" href="./demo.mp4" target="_blank" rel="noopener">🎬 57s HD Demo</a>
+          <a class="btn" href="./demo.mp4" target="_blank" rel="noopener">🎬 HD Demo (1m49s)</a>
           <a class="btn" href="./deck.html">📊 10-Slide Deck</a>
           <a class="btn" href="https://github.com/AndreyJackKali/veil-tender" target="_blank" rel="noopener">📦 GitHub</a>
           <button class="btn" type="button" onclick="window.print()">🖨 Print / PDF</button>
@@ -351,10 +351,10 @@
       </section>
 
       <section class="card video-card">
-        <h2>🎬 57-Second Narrated HD Walkthrough (1280×720)</h2>
+        <h2>🎬 Narrated HD Walkthrough (v1.4.0 · 1280×720 · 1m49s)</h2>
         <video class="video-player" controls playsinline preload="metadata">
           <source src="./demo.mp4" type="video/mp4" />
-          Watch the 57-second walkthrough at <a href="./demo.mp4">demo.mp4</a>.
+          Watch the v1.4.0 narrated walkthrough at <a href="./demo.mp4">demo.mp4</a>.
         </video>
         <div class="video-meta">
           <span>Demonstrates real Compact 0.36.1 circuit compilation, dual-ledger sealed bidding, pre-award compliance lock, adversarial exploit rejections, and offline Auditor Receipt verification.</span>
@@ -401,13 +401,13 @@
             <tbody>
               <tr>
                 <td><strong>1. Midnight Compact Depth &amp; Dual-Ledger Privacy</strong></td>
-                <td><code>pkgs/contract/src/veil_tender.compact</code> (276 LOC) compiles cleanly under official <code>compact 0.36.1</code> into 8 proof circuits + 3 pure crypto helpers. Private witnesses (<code>sk</code>, <code>amount</code>, <code>salt</code>, <code>min_band</code>, <code>max_band</code>, <code>policy_salt</code>) never cross <code>disclose()</code>.</td>
+                <td><code>pkgs/contract/src/veil_tender.compact</code> (275 LOC) compiles cleanly under official <code>compact 0.36.1</code> into 8 proof circuits + 3 pure crypto helpers. Private witnesses (<code>sk</code>, <code>amount</code>, <code>salt</code>, <code>min_band</code>, <code>max_band</code>, <code>policy_salt</code>) never cross <code>disclose()</code>.</td>
                 <td>Inspect all 8 real ZKIR digests in <a href="./#inspectorSection">Circuit Inspector</a> &amp; <a href="./compact-artifacts.json">compact-artifacts.json</a></td>
               </tr>
               <tr>
                 <td><strong>2. Selective Compliance Innovation</strong></td>
                 <td>Closes the self-attestation loophole: issuers pre-commit a private audit corridor via <code>lock_compliance_policy()</code> before award; winners prove membership AND preimage opening of <code>policy_commitment</code> with zero bound disclosure.</td>
-                <td><code>veil_tender.compact</code> L109–L128 &amp; L219–L250 · verified in 37 runtime tests</td>
+                <td><code>veil_tender.compact</code> L109–L128 &amp; L232–L258 · verified in 37 runtime tests</td>
               </tr>
               <tr>
                 <td><strong>3. Adversarial Security &amp; Formal Invariants</strong></td>

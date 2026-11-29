@@ -636,7 +636,7 @@
   <span style="display:flex;gap:12px;flex-wrap:wrap;">
     <a href="judge-brief.html" style="color:var(--accent2);text-decoration:none;font-weight:600;">1-Page Judge Brief</a>
     <a href="deck.html" style="color:var(--accent2);text-decoration:none;">10-Slide Deck</a>
-    <a href="demo.mp4" target="_blank" rel="noopener" style="color:var(--accent2);text-decoration:none;">57s HD Demo</a>
+    <a href="demo.mp4" target="_blank" rel="noopener" style="color:var(--accent2);text-decoration:none;">Narrated HD Demo</a>
     <a href="compact-artifacts.json" target="_blank" rel="noopener" style="color:var(--accent2);text-decoration:none;">Artifact Manifest</a>
     <a href="https://github.com/AndreyJackKali/veil-tender" target="_blank" rel="noopener" style="color:var(--accent2);text-decoration:none;">GitHub ↗</a>
   </span>
@@ -794,6 +794,15 @@ async function resetTender() {
   privateVault = {};
   privatePolicy = null;
   document.getElementById("auditLog").innerHTML = "";
+  for (let i = 0; i < 9; i++) {
+    const atkEl = document.getElementById("atkRes" + i);
+    if (atkEl) {
+      atkEl.textContent = "Ready";
+      atkEl.className = "attack-res";
+    }
+  }
+  const verifyBox = document.getElementById("verifyResult");
+  if (verifyBox) verifyBox.style.display = "none";
   log(`constructor(tid=0x42..42, reserve_cap=$${state.reserveCap.toLocaleString()}) -> phase=open, policy_locked=false, issuer_pk=0x${issuerPk.slice(0, 12)}...`, "ok");
   render();
 }
